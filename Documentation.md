@@ -39,7 +39,7 @@ Nature of Dating
 ![image](https://github.com/user-attachments/assets/fb8f59b1-cbca-4161-a8fc-0ed9cda3648d)
 
 # CREATIVES DESIGN - DECEMBER 4
-* Creating Visuals and Images
+* Creating Visuals and Images (same roles as Brand Guidelines)
 
 # GITHUB PROGRAMMING - DECEMBER 4 - DECEMBER 8
 ## Roles:
