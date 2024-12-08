@@ -35,6 +35,8 @@ Nature of Dating
 # CREATIVE BRAND GUIDELINES - NOVEMBER 30
 * Website Layout 
 * Color Palette and Font
+## Roles
+![image](https://github.com/user-attachments/assets/fb8f59b1-cbca-4161-a8fc-0ed9cda3648d)
 
 # CREATIVES DESIGN - DECEMBER 4
 * Creating Visuals and Images
